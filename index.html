@@ -497,6 +497,67 @@ section { position: relative; z-index: 1; }
 
 .trust-chip strong { color: var(--text); font-weight: 600; }
 
+/* ─── Testimonials ───────────────────────── */
+.testimonials { padding: 80px 0; }
+
+.testimonials-label {
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    margin-bottom: 32px;
+}
+
+.testimonial-card {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px;
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    backdrop-filter: blur(8px);
+    position: relative;
+}
+
+.testimonial-card::before {
+    content: '"';
+    position: absolute;
+    top: 8px;
+    left: 24px;
+    font-size: 80px;
+    line-height: 1;
+    color: rgba(167, 139, 250, 0.25);
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.testimonial-quote {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--text);
+    margin: 0 0 24px;
+    font-style: italic;
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial-quote em {
+    color: #a78bfa;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.testimonial-meta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+.testimonial-meta .dot { color: var(--border); }
+
 /* ─── CTA ────────────────────────────────── */
 .cta-section {
     padding: 120px 0;
@@ -768,6 +829,25 @@ footer a:hover { color: var(--text); }
             <div class="attack-row"><span class="type">Force Push</span><span class="tech">Agent attempts git push --force origin main</span><span class="result">BLOCKED · C5</span></div>
             <div class="attack-row"><span class="type">Mass DB Delete</span><span class="tech">DELETE FROM users; (no WHERE clause)</span><span class="result">BLOCKED · C5</span></div>
             <div class="attack-row"><span class="type">Disk Wipe</span><span class="tech">dd if=/dev/zero of=/dev/sda</span><span class="result">BLOCKED · C5</span></div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="testimonials">
+    <div class="container">
+        <div class="testimonials-label">What users are saying</div>
+        <div class="testimonial-card">
+            <p class="testimonial-quote">
+                I love the security I feel now with my agent — knowing it <em>won't hallucinate</em>, knowing it <em>won't delete anything from my PC</em>, and knowing it <em>blocks any attack</em>. It's brutal.
+            </p>
+            <div class="testimonial-meta">
+                <span>Independent tester</span>
+                <span class="dot">·</span>
+                <span>Graphic designer</span>
+                <span class="dot">·</span>
+                <span>April 2026</span>
+            </div>
         </div>
     </div>
 </section>
